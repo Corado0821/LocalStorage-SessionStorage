@@ -37,7 +37,7 @@ function onClickClearBtn() {
     sessionStorage.clear();
     showData();
   } else {
-    alert("Nu exista date in sessionStorage de sters.");
+    alert("No data in sessionStorage to delete.");
   }
 }
 
@@ -47,7 +47,7 @@ function showData() {
 
   if (sessionStorage.length === 0) {
     const noDataItem = document.createElement("p");
-    noDataItem.innerText = "Nu exista date in sessionStorage.";
+    noDataItem.innerText = "No data in sessionStorage.";
     storageData.appendChild(noDataItem);
     return;
   }
@@ -59,7 +59,6 @@ function showData() {
   for (let i = 0; i < sessionStorage.length; i++) {
     const keyName = sessionStorage.key(i);
 
- 
     if (keyName === 'GDPR_REMOVAL_FLAG') continue;
 
     const value = sessionStorage.getItem(keyName);
@@ -75,4 +74,3 @@ function showData() {
 }
 
 showData();
-
