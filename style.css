@@ -1,0 +1,50 @@
+* {box-sizing: border-box;}
+
+body {
+  font-family : sans-serif;
+}
+
+.storage-form {
+  margin-bottom : 1rem;
+}
+.storage-form input {
+  padding : .5rem;
+
+}
+
+button {
+  color: white;
+  background-color: cadetblue;
+  border-color: cadetblue;
+  padding : .5rem;
+  cursor : pointer;
+}
+
+.clear-btn {
+  background-color: crimson;
+  padding: 1rem;
+}
+
+.storage-data {
+  background-color: cadetblue;
+  margin-top: 2rem;
+  padding: 22px 8px;
+}
+.items {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0;
+
+}
+
+.items li {
+  background-color: white;
+padding: 1rem;;
+}
+
+.items li:hover {
+  background-color: lightblue;
+  cursor: pointer;
+}
